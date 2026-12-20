@@ -1,0 +1,16 @@
+name: financeiro_pipeline
+version: "1.0.0"
+profile: financeiro_pipeline
+model-paths: ["models"]
+
+models:
+  financeiro_pipeline:
+    bronze:
+      +schema: bronze
+      +materialized: table
+    silver:
+      +schema: silver
+      +materialized: table
+    gold:
+      +schema: gold
+      +materialized: table
